@@ -1,4 +1,4 @@
-# 🟢 Paulo Vitor
+# 🐽 Paulo Vitor
 
 ### `Java Developer | FRC Robotics`
 
