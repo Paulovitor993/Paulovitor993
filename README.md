@@ -1,16 +1,27 @@
-## Hi there 👋
+# 🟢 Paulo Vitor
 
-<!--
-**Paulovitor993/Paulovitor993** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `Java Developer | FRC Robotics`
 
-Here are some ideas to get you started:
+Integrante da **Krypton FRC #9487** 🤖
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Apaixonado por tecnologia, programação e engenharia. Desenvolvendo soluções através da robótica e aprendendo algo novo a cada projeto.
+
+---
+
+### ⚡ Technologies
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![WPILib](https://img.shields.io/badge/WPILib-00C853?style=flat-square)
+![CTRE](https://img.shields.io/badge/CTRE-00C853?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### 🤖 Krypton FRC #9487
+
+Ciência • Tecnologia • Engenharia • Matemática
+
+Desenvolvendo robôs, soluções e novas ideias através da FIRST Robotics Competition.
+
+---
+<p align="center">
+  <i>"Building the future through technology."</i>
+</p>
